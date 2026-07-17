@@ -26,7 +26,7 @@ By integrating AI large language models, computer vision, and robot control tech
 Suitable for university labs, robotics competitions, artificial intelligence research, and industrial prototyping. Comprehensive tutorials, sample projects, and open-source resources help users quickly develop practical robotic applications.
 
 # More Details
-[Click here]()
+[Click here](https://category.yahboom.net/products/dofbot-ultra)
 
 # Please Contact Us
 If you have any problem when using our robot after checking the tutorial, please contact us.
