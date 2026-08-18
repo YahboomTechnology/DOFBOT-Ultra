@@ -1,0 +1,12 @@
+DOFBOT-Ultra Raspberry Pi Version + USB Camera Installation Video:
+https://www.youtube.com/watch?v=IHDiccWGy8w&t=2s
+
+DOFBOT-Ultra Raspberry Pi Version + Depth Camera Installation Video:
+https://youtu.be/3IEwGJZlgTc
+
+DOFBOT-Ultra RDK Version + USB Camera Installation Video:
+https://youtu.be/jjGP_tnVEPg
+
+
+DOFBOT-Ultra RDK Version + Depth Camera Installation Video:
+https://youtu.be/AGf3A7pCdsY
